@@ -52,6 +52,7 @@ My personal site: React on the front, Go on the back, a custom CMS to manage it 
 
 | | Role | What I did |
 | --- | --- | --- |
+| **Apr&nbsp;2026&nbsp;—&nbsp;present** | **Freelance Software Engineer**<br>Self-employed, Dublin 🇮🇪 | Building and running my own products, from architecture and backend to web, mobile, desktop and infrastructure. |
 | **Nov&nbsp;2024&nbsp;—&nbsp;Jul&nbsp;2026** | **Generative AI Annotator**<br>Covalen Solutions, Ireland 🇮🇪 | Evaluated and annotated AI-generated content for quality, safety and policy compliance, working entirely in English. |
 | **Feb&nbsp;2023&nbsp;—&nbsp;Nov&nbsp;2024** | **Software Engineer**<br>Inetum Norte | Full-stack development of microservices for Navarra's public administration: APIs, integrations and data synchronization. |
 | **Feb&nbsp;2022&nbsp;—&nbsp;Jun&nbsp;2024** | **CTO & Software Engineer**<br>Dango Esports 🍡 | Built and deployed the whole web platform, ran the servers, and made the trailers, graphics and music. |
