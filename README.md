@@ -1,127 +1,101 @@
-# Hello there, I'm Rubén! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-
-<a href="https://ruben.iriso.dev">
-  <img src="https://github.com/rubeniriso/rubeniriso/blob/main/BANNERGENERICO2.png?raw=true" alt="Rubén Iriso Banner">
-</a>
-
-## 🧑‍💻 About me
-
-I'm a Software Engineer who loves learning, building, and constantly expanding my toolkit.
-
-I graduated with a degree in Computer Science in 2023 and have been working full-time as a Software Engineer at Inetum Norte since then, developing software for public administration and working on microservices, integrations, data synchronization, and distributed systems.
-
-I've also had the opportunity to work in Ireland as a **Generative AI Annotator**, helping improve AI systems while working in an international environment and using English on a daily basis. It was my first professional experience in Ireland and an important step in both my technical and personal growth.
-
-I'm particularly interested in backend development, software architecture, distributed systems, AI, and building scalable software. I enjoy understanding how things work under the hood and turning ideas into real, production-ready projects.
-
-Outside of work, I enjoy building side projects, experimenting with new technologies, and creating things simply because I'm curious to see how they work.
-
-🌐 **Portfolio:** <a href="https://ruben.iriso.dev">ruben.iriso.dev</a>
-
-🚀 **Open to new projects, collaborations, and interesting technical challenges.**
-## 👨‍💻 Currently working on...
-- **Kangym 🇯🇵** — An app to kickstart a Japanese learner's journey, using the full power of SRS and mnemonics. Beta is now live at <a href="https://kangym.com">kangym.com</a>
-  
-  
-  `Astro` · `React` · `TypeScript` · `Golang` · `SEO` · `CI/CD` · `Cursor` · `Grok` · `Claude`
-
-
-- **Leaquify 🚀** — A web platform designed to connect content creators with potential customers and help creators turn their audience into business opportunities.
-
-  Built with a strong focus on **SEO optimization**, discoverability, and conversion.
-
-  `React` · `TypeScript` · `Golang` · `SEO` · `CI/CD`
-  
-## 👨‍💻 Work experience...
-
-- **Software Engineer at Inetum Norte** — Working as a full-stack developer on several microservices for Navarra's public administration.
-  - Designing and developing microservices
-  - Data synchronization between different systems
-  - Integrations with other microservices and external services
-  - Working with APIs and distributed systems
-  - Building and maintaining production software
-
-- **Generative AI Annotator 🇮🇪** — My first professional experience in Ireland, working with Generative AI systems in an international environment.
-  - Evaluating and annotating AI-generated content
-  - Helping improve the quality and reliability of AI systems
-  - Working in English on a daily basis
-  - Gaining experience in the rapidly evolving field of Generative AI
-
-- **CTO at Dango Esports 🍡** — A company I started with two friends in 2022 that went from amateur to professional competition in the Spanish League of Legends circuit in less than a year and a half.
-  - Built and deployed the organization's website
-  - Managed VPS infrastructure and Nginx
-  - Worked on backend and frontend development
-  - Created trailers, presentations, music, and other technical/media content
-  - Basically, if it was nerdy, I probably had something to do with it!
-
-## 📦 Recent projects I've worked on
-
-- **Dango Esports Website 🎮🍡** — Official website for my esports organization.
-
-  `Next.js` · `Tailwind CSS` · `GraphQL` · `KeystoneJS` · `MongoDB`
-
-  <a href="https://dangoesports.com/">Live website → dangoesports.com</a>
-
-- **Portfolio 🌐** — A simple personal portfolio focused on showcasing my experience, projects, and technical skills.
-
-  Built with **React + TypeScript** for the frontend and **Golang** for the backend.
-
-  Developed using **Cursor + Grok** and deployed on a VPS with a fully automated **CI/CD pipeline using GitHub Actions**.
-
-  <a href="https://ruben.iriso.dev">Check it out → ruben.iriso.dev</a>
-
-## 📖 Currently learning...
-
-- **Go (Golang)** ⏩
-- Software architecture and scalable systems
-- Data structures & algorithms
-- System design
-- Generative AI
-- Cloud infrastructure and DevOps
-
-## 🎯 Career interests
-
-I'm particularly interested in opportunities where I can work on:
-
-- Backend and distributed systems
-- Microservices and APIs
-- Cloud infrastructure
-- Scalable software
-- Software architecture
-- Generative AI
-- Data-intensive systems
-- Developer tooling
-- High-impact engineering problems
-
-I'm always open to **new projects, collaborations, and interesting technical challenges**.
-
----
+<a href="https://ruben.iriso.dev"><img src="assets/header.webp" alt="Ruben Iriso, software developer. ruben.iriso.dev" width="100%"></a>
 
 <p align="center">
-  <a href="https://ruben.iriso.dev">
-    <img src="https://img.shields.io/badge/Portfolio-ruben.iriso.dev-blue?style=for-the-badge" alt="Portfolio">
-  </a>
+  <a href="https://ruben.iriso.dev"><img src="https://img.shields.io/badge/Portfolio-ff4b2b?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/rubeniriso"><img src="https://img.shields.io/badge/LinkedIn-140a08?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://kangym.com"><img src="https://img.shields.io/badge/Kangym-ff4b2b?style=for-the-badge" alt="Kangym"></a>
 </p>
-  
-## 🔧 Technologies
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![NEXT.JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![ASP.NET CORE](https://img.shields.io/badge/ASP.NET-%23321785.svg?style=for-the-badge&logo=dotnet&logoColor=WHITE)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-%23699eca.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/sql_server-%2300f.svg?style=for-the-badge&logo=sql-server&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+
+Hello there, I'm Rubén! 👋 I'm a software engineer who likes building products end to end: the backend, the interface, and the server they run on. I'm most interested in backend development, distributed systems and AI, and I'm **open to new projects, collaborations and interesting technical challenges**.
+
+## Projects
+
+<a href="https://kangym.com"><img src="assets/kangym.webp" alt="Kangym: learn kanji with spaced repetition and stories" width="100%"></a>
+
+An app that teaches kanji with a keyword, a story and spaced repetition. I built it end to end: web app, Go API, admin analytics portal, CI/CD and servers.
+
+**[kangym.com](https://kangym.com)**
+
+<br>
+
+<a href="https://ruben.iriso.dev/language-academy"><img src="assets/language-academy.webp" alt="Language Academy: one story a day, corrected by Claude" width="100%"></a>
+
+A desktop app for learning a language by reading. Tap any word to see what it means there, practise one grammar point, and Claude corrects your work and writes the next day.
+
+**[Website](https://ruben.iriso.dev/language-academy)** · **[Code](https://github.com/rubeniriso/language-academy)**
+
+<br>
+
+<a href="https://ruben.iriso.dev/kilofy"><img src="assets/kilofy.webp" alt="Kilofy: a gym log that stays on your phone" width="100%"></a>
+
+A strength training log for Android, with routines, automatic progression, charts, widgets and Health Connect. No account, no ads and no server.
+
+**[Website](https://ruben.iriso.dev/kilofy)** · **[Code](https://github.com/rubeniriso/kilofy)**
+
+<br>
+
+<a href="https://dangoesports.com"><img src="assets/dango-esports.webp" alt="Dango Esports: the website of the club I co-founded" width="100%"></a>
+
+The website of the esports club I started with two friends in 2022, which went from amateur to professional competition in the Spanish League of Legends circuit in under a year and a half.
+
+**[dangoesports.com](https://dangoesports.com)**
+
+<br>
+
+<a href="https://ruben.iriso.dev"><img src="assets/portfolio.webp" alt="Portfolio: my timeline and blog, with a CMS of its own" width="100%"></a>
+
+My personal site: React on the front, Go on the back, a custom CMS to manage it all, and automated deploys to a VPS.
+
+**[ruben.iriso.dev](https://ruben.iriso.dev)**
+
+<br>
+
+<img src="assets/leaquify.webp" alt="Leaquify: connects creators with potential customers" width="100%">
+
+A web platform that connects content creators with potential customers and helps them turn their audience into business opportunities.
+
+## Experience
+
+| | Role | What I did |
+| --- | --- | --- |
+| **Nov 2024 — Jul 2026** | **Generative AI Annotator**<br>Covalen Solutions, Ireland 🇮🇪 | Evaluated and annotated AI-generated content for quality, safety and policy compliance, working entirely in English. |
+| **Feb 2023 — Nov 2024** | **Software Engineer**<br>Inetum Norte | Full-stack development of microservices for Navarra's public administration: APIs, integrations and data synchronization. |
+| **Feb 2022 — Jun 2024** | **CTO & Software Engineer**<br>Dango Esports 🍡 | Built and deployed the whole web platform, ran the servers, and made the trailers, graphics and music. |
+| **Sep 2019 — Sep 2023** | **BSc Computer Science**<br>Universidad Pública de Navarra | |
+
+## Tech I work with
+
+**Languages**
+
+<img src="https://img.shields.io/badge/Go-140a08?style=for-the-badge&logo=go&logoColor=ff4b2b" alt="Go">
+<img src="https://img.shields.io/badge/TypeScript-140a08?style=for-the-badge&logo=typescript&logoColor=ff4b2b" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-140a08?style=for-the-badge&logo=javascript&logoColor=ff4b2b" alt="JavaScript">
+<img src="https://img.shields.io/badge/Rust-140a08?style=for-the-badge&logo=rust&logoColor=ff4b2b" alt="Rust">
+<img src="https://img.shields.io/badge/Dart-140a08?style=for-the-badge&logo=dart&logoColor=ff4b2b" alt="Dart">
+
+**Frontend**
+
+<img src="https://img.shields.io/badge/React-140a08?style=for-the-badge&logo=react&logoColor=ff4b2b" alt="React">
+<img src="https://img.shields.io/badge/Next.js-140a08?style=for-the-badge&logo=nextdotjs&logoColor=ff4b2b" alt="Next.js">
+<img src="https://img.shields.io/badge/Astro-140a08?style=for-the-badge&logo=astro&logoColor=ff4b2b" alt="Astro">
+<img src="https://img.shields.io/badge/Svelte-140a08?style=for-the-badge&logo=svelte&logoColor=ff4b2b" alt="Svelte">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-140a08?style=for-the-badge&logo=tailwindcss&logoColor=ff4b2b" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Flutter-140a08?style=for-the-badge&logo=flutter&logoColor=ff4b2b" alt="Flutter">
+
+**Backend and data**
+
+<img src="https://img.shields.io/badge/.NET-140a08?style=for-the-badge&logo=dotnet&logoColor=ff4b2b" alt=".NET">
+<img src="https://img.shields.io/badge/Node.js-140a08?style=for-the-badge&logo=nodedotjs&logoColor=ff4b2b" alt="Node.js">
+<img src="https://img.shields.io/badge/GraphQL-140a08?style=for-the-badge&logo=graphql&logoColor=ff4b2b" alt="GraphQL">
+<img src="https://img.shields.io/badge/PostgreSQL-140a08?style=for-the-badge&logo=postgresql&logoColor=ff4b2b" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MongoDB-140a08?style=for-the-badge&logo=mongodb&logoColor=ff4b2b" alt="MongoDB">
+<img src="https://img.shields.io/badge/SQLite-140a08?style=for-the-badge&logo=sqlite&logoColor=ff4b2b" alt="SQLite">
+
+**Infrastructure**
+
+<img src="https://img.shields.io/badge/Docker-140a08?style=for-the-badge&logo=docker&logoColor=ff4b2b" alt="Docker">
+<img src="https://img.shields.io/badge/GitHub%20Actions-140a08?style=for-the-badge&logo=githubactions&logoColor=ff4b2b" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/nginx-140a08?style=for-the-badge&logo=nginx&logoColor=ff4b2b" alt="nginx">
+<img src="https://img.shields.io/badge/Linux-140a08?style=for-the-badge&logo=linux&logoColor=ff4b2b" alt="Linux">
+
+**Currently learning:** Go in depth, software architecture, system design, generative AI and cloud infrastructure.
