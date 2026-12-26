@@ -48,12 +48,6 @@ My personal site: React on the front, Go on the back, a custom CMS to manage it 
 
 **[ruben.iriso.dev](https://ruben.iriso.dev)**
 
-<br>
-
-<img src="assets/leaquify.webp" alt="Leaquify: connects creators with potential customers" width="100%">
-
-A web platform that connects content creators with potential customers and helps them turn their audience into business opportunities.
-
 ## Experience
 
 | | Role | What I did |
